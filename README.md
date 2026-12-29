@@ -8,7 +8,7 @@
 - `notebooks/BDF_Projet_E1.ipynb` à `E4.ipynb` — Implémentation : exécution reproductible.
 Pipeline Big Data distribué conçu dans le cadre du module **Big Data Frameworks** (M1 PEX Data Engineering & IA, EFREI Bordeaux — binôme avec Allan Miguel Domguia) pour ingérer, fiabiliser et modéliser les données de **48 nanosatellites** (7 sources hétérogènes) et produire **7 indicateurs quotidiens**.
 
-![Architecture NanoOrbit](assets/Architectures%203%20zones.png)
+![Architecture NanoOrbit](assets/architecture-3-zones.png)
 
 ## Architecture 3 zones (HDFS)
 
@@ -27,5 +27,6 @@ Pipeline Big Data distribué conçu dans le cadre du module **Big Data Framework
 ## Livrables
 
 - [Dossier de synthèse complet](docs/nanoorbit-synthese.pdf)
+
 
 

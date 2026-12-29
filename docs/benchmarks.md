@@ -13,3 +13,7 @@
 ## Commandes de verification rapides
 - `git status -s`
 - `Get-ChildItem docs, notebooks, assets`
+
+## Interprétation & limites
+- **Gain d'échelle sous-linéaire** : passer du palier P2 au palier P3 multiplie le volume par 10 pour un temps ×3,3 grâce au compactage Parquet et à l'élagage Catalyst.
+- **Limites du périmètre** : les benchmarks ont été mesurés dans l'environnement de labo EFREI ; l'orchestration automatisée (type Airflow/CI) et le déploiement multi-nœuds hors Docker restent hors périmètre.

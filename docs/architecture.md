@@ -11,3 +11,8 @@ Pipeline Big Data distribué conçu en binôme (avec Allan Miguel Domguia — EF
 - **Parquet partitionné + compactage** : réduit l'overhead des petits fichiers JSON et accélère les lectures.
 - **SCD Type 2 sur les missions** : conserve l'historique des affectations pour éviter les erreurs de jointure temporelle.
 - **Écrasement dynamique (`partitionOverwriteMode=dynamic`)** : sécurise les rejeux ciblés sans écraser l'historique hors périmètre.
+
+## Modèle en étoile & exécution
+- **Dimensions (4)** : satellites (avec historique SCD Type 2 sur les missions), dates, zones/stations, types d'anomalies.
+- **Faits (3)** : télémétrie, passages/contacts, anomalies/quarantaine.
+- **Workflow** : exécuter `notebooks/BDF_Projet_E1.ipynb` à `E4.ipynb` dans l'ordre sur le cluster Spark 3.5 + HDFS, puis lancer `python -m unittest discover -s tests -v`.
