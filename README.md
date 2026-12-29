@@ -1,5 +1,11 @@
 # NanoOrbit — Distributed Big Data Pipeline (Spark 3.5 & HDFS)
 
+
+## Documentation
+- `docs/nanoorbit-synthese.pdf` — Recruteurs / jury : rapport complet de synthèse.
+- `docs/architecture.md` — Tech leads : 3 zones HDFS, modèle en étoile SCD2 et ADR courtes.
+- `docs/benchmarks.md` — Performance : compactage Parquet, Catalyst, skew et montée en charge.
+- `notebooks/BDF_Projet_E1.ipynb` à `E4.ipynb` — Implémentation : exécution reproductible.
 Pipeline Big Data distribué conçu dans le cadre du module **Big Data Frameworks** (M1 PEX Data Engineering & IA, EFREI Bordeaux — binôme avec Allan Miguel Domguia) pour ingérer, fiabiliser et modéliser les données de **48 nanosatellites** (7 sources hétérogènes) et produire **7 indicateurs quotidiens**.
 
 ![Architecture NanoOrbit](assets/architecture-nanoorbit.png)
@@ -22,3 +28,4 @@ Pipeline Big Data distribué conçu dans le cadre du module **Big Data Framework
 
 - [Dossier de synthèse complet](docs/NanoOrbit_Dossier_synthese_complet.pdf)
 - [Support de présentation](docs/NanoOrbit_Presentation.pdf)
+
