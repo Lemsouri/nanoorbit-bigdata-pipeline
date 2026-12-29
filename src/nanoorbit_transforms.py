@@ -6,7 +6,7 @@ import re
 
 
 def kelvin_to_celsius(temp_kelvin: float | None) -> float | None:
-    """Convertit une temperature en Kelvin vers Celsius (arrondie a 2 decimales)."""
+    """Convertit une température en Kelvin vers Celsius (arrondie à 2 décimales)."""
     if temp_kelvin is None or temp_kelvin < 0:
         return None
     return round(temp_kelvin - 273.15, 2)
@@ -24,7 +24,7 @@ def normalize_satellite_id(raw_id: str | None) -> str | None:
 
 
 def is_valid_temp_celsius(temp_c: float | None, min_c: float = -120.0, max_c: float = 150.0) -> bool:
-    """Verifie qu'une temperature en degres Celsius reste dans une plage plausible."""
+    """Vérifie qu'une température en degrés Celsius reste dans une plage plausible."""
     if temp_c is None:
         return False
     return min_c <= temp_c <= max_c

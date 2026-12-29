@@ -5,7 +5,9 @@
 - `docs/nanoorbit-synthese.pdf` — Recruteurs / jury : rapport complet de synthèse.
 - `docs/architecture.md` — Tech leads : 3 zones HDFS, modèle en étoile SCD2 et ADR courtes.
 - `docs/benchmarks.md` — Performance : compactage Parquet, Catalyst, skew et montée en charge.
-- `notebooks/BDF_Projet_E1.ipynb` à `E4.ipynb` — Implémentation : exécution reproductible.
+- `notebooks/BDF_Projet_E1.ipynb` à `E4.ipynb` — Implémentation : exécution reproductible.
+- `src/nanoorbit_transforms.py` — Transformations : conversion K -> °C, normalisation d'ID et validation.
+- `tests/test_transforms.py` — Tests unitaires : exécution via `python -m unittest discover -s tests -v`.
 Pipeline Big Data distribué conçu dans le cadre du module **Big Data Frameworks** (M1 PEX Data Engineering & IA, EFREI Bordeaux — binôme avec Allan Miguel Domguia) pour ingérer, fiabiliser et modéliser les données de **48 nanosatellites** (7 sources hétérogènes) et produire **7 indicateurs quotidiens**.
 
 ![Architecture NanoOrbit](assets/architecture-3-zones.png)
@@ -27,6 +29,7 @@ Pipeline Big Data distribué conçu dans le cadre du module **Big Data Framework
 ## Livrables
 
 - [Dossier de synthèse complet](docs/nanoorbit-synthese.pdf)
+
 
 
 
